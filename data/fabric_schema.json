@@ -1,0 +1,43 @@
+{
+  "enterprise_learning_ontology": {
+    "roles": [
+      {
+        "role_id": "ROLE-001",
+        "title": "Cloud Engineer",
+        "required_certifications": ["AZ-204", "AZ-305"]
+      },
+      {
+        "role_id": "ROLE-002",
+        "title": "DevOps Engineer",
+        "required_certifications": ["AZ-400"]
+      }
+    ],
+    "certifications": [
+      {
+        "cert_id": "AZ-204",
+        "name": "Developing Solutions for Microsoft Azure",
+        "skills_covered": ["API Development", "Azure Functions", "Storage"],
+        "recommended_study_hours": 20,
+        "pass_threshold_score": 75
+      },
+      {
+        "cert_id": "AZ-400",
+        "name": "Designing and Implementing Microsoft DevOps Solutions",
+        "skills_covered": ["CI/CD", "Monitoring", "GitHub Actions"],
+        "recommended_study_hours": 25,
+        "pass_threshold_score": 75
+      }
+    ],
+    "synthetic_learners": [
+      {
+        "learner_id": "L-1001",
+        "employee_id": "EMP-001",
+        "role_id": "ROLE-001",
+        "target_certification": "AZ-204",
+        "historical_practice_score_avg": 67,
+        "hours_studied_to_date": 18,
+        "exam_outcome": "Fail"
+      }
+    ]
+  }
+}

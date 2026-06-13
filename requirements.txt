@@ -1,0 +1,5 @@
+azure-ai-projects
+azure-identity
+langgraph
+langchain-core
+python-dotenv
